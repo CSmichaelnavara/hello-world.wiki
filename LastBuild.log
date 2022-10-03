@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2022.8.14.1" projectFile="D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation\Holixa.ArkDev.InventorCommon.Documentation.shfbproj" started="29.09.2022 22:33:09">
+<buildStep step="Initializing">
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder&#39;
+Locating components in the following folder(s):
+    D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components
+Using framework reflection data for &#39;.NET Framework 4.8&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
+Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown&#39;
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.csproj
+    Found project &#39;D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.csproj&#39;
+
+Parsing project files
+    Found assembly &#39;D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon\bin\Debug\Holixa.ArkDev.InventorCommon.dll&#39; (.NETFramework 4.8)
+
+References to include:
+    Autodesk.Inventor.Interop, Version=23.0.0.0, Culture=neutral, PublicKeyToken=d84147f8b4276564, processorArchitecture=MSIL
+    stdole, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a
+
+Copying XML comments files
+    D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon\bin\Debug\Holixa.ArkDev.InventorCommon.xml -&gt; D:\MD\Working\Holixa.ArkDev.InventorCommon.xml
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00,0020
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00,0010
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-046e745d-cb1e-46ea-93a5-992dc703de06.proj]
+Vytv&#160;&#253;enˇ sestavenˇ bylo zah&#160;jeno 29.09.2022 22:33:10.
+Projekt D:\MD\Working\GenerateRefInfo-046e745d-cb1e-46ea-93a5-992dc703de06.proj v uzlu 1 (věchozˇ cˇle).
+PrepareForBuild:
+  Probˇh&#160; vytv&#160;&#253;enˇ adres&#160;&#253;e obj\Debug\.
+GenerateBindingRedirects:
+  &#233;kol ResolveAssemblyReferences nevr&#160;til &#167;&#160;dn‚ n&#160;vrhy na p&#253;esmŘrov&#160;nˇ vazeb.
+GenerateRefInfo:
+  Microsoft.Build (v17.3.1+2badb37d109910fbd3155cf8743224b7a27494d8)
+  c Microsoft Corporation. All rights reserved.
+  No source code context base path specified.  Source context information is unavailable.
+  Loaded 1 assemblies for reflection and 3 dependency assemblies.
+  Wrote information on 5 namespaces, 27 types, and 277 members
+  Merging duplicate type and member information
+  Merged 0 duplicate type(s) and 0 duplicate member(s)
+Sestavenˇ projektu D:\MD\Working\GenerateRefInfo-046e745d-cb1e-46ea-93a5-992dc703de06.proj (s věchozˇmi cˇli) bylo dokonźeno.
+    Last step completed in 00:00:01,2583
+</buildStep>
+<buildStep step="ApplyDocumentModel">
+Applying document model to reflection output...
+    Last step completed in 00:00:00,0237
+</buildStep>
+<buildStep step="AddApiTopicFilenames">
+Adding topic filenames to API members...
+    Unique name M_Holixa_ArkDev_InventorCommon_ComponentProperties_GetThumbnail_1 generated for M:Holixa.ArkDev.InventorCommon.ComponentProperties.GetThumbnail(Inventor.Document)
+    Unique name M_Holixa_ArkDev_InventorCommon_PictureDispConverter_ToIPictureDisp_1 generated for M:Holixa.ArkDev.InventorCommon.PictureDispConverter.ToIPictureDisp(System.Drawing.Image)
+    Unique name M_Holixa_ArkDev_InventorCommon_InventorUI_RibbonUI_CreateCommandButton_1 generated for M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateCommandButton(Holixa.ArkDev.InventorCommon.CommandBase.ICommand,System.String,System.String,Holixa.ArkDev.InventorCommon.CommandBase.ICommandIcon,System.String,System.String,Inventor.CommandTypesEnum)
+    Unique name M_Holixa_ArkDev_InventorCommon_InventorUI_RibbonUI_CreateRibbonTab_1 generated for M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateRibbonTab(System.String,System.String,System.String,System.String,System.Boolean,System.Boolean)
+    Unique name M_Holixa_ArkDev_InventorCommon_InventorUI_RibbonUI_Dispose_1 generated for M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.Dispose(System.Boolean)
+    Last step completed in 00:00:00,0229
+</buildStep>
+<buildStep step="GenerateApiTopicManifest">
+Generating API topic manifest...
+    Last step completed in 00:00:00,0059
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00,1697
+</buildStep>
+<buildStep step="CopyConceptualContent">
+Copying conceptual content...
+Checking for token files...
+Checking for code snippets files...
+Copying images and creating the media map file...
+Generating conceptual topic files
+    Parsing topic file &#39;D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation\Content\Welcome.aml&#39;
+    D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation\Content\Welcome.aml -&gt; D:\MD\Working\ddueXml\f9d9a2b6-829f-481a-ae30-ef7f48c60d3e.xml
+    Parsing topic file &#39;D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation\Content\VersionHistory\VersionHistory.aml&#39;
+    D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation\Content\VersionHistory\VersionHistory.aml -&gt; D:\MD\Working\ddueXml\a847d9fa-01af-4f52-9c6f-99455155087f.xml
+    Parsing topic file &#39;D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation\Content\VersionHistory\v1.0.0.0.aml&#39;
+    D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation\Content\VersionHistory\v1.0.0.0.aml -&gt; D:\MD\Working\ddueXml\f33e012a-69d5-4a52-98e8-d837fe0aa0f2.xml
+    Last step completed in 00:00:00,0300
+</buildStep>
+<buildStep step="CreateConceptualTopicConfigs">
+Creating conceptual topic configuration files...
+    Companion files
+    _ContentMetadata_.xml
+    Merging topic IDs into reference topic manifest file
+    Last step completed in 00:00:00,0079
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+D:\GIT\P-INV-InventorCommon\Development\src\Holixa.ArkDev.InventorCommon\Holixa.ArkDev.InventorCommon.Documentation\icons\Help.png -&gt; D:\MD\Working\Output\Markdown\icons\Help.png
+    Last step completed in 00:00:00,0022
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00,0010
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file for API content...
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:00,0149
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    Last step completed in 00:00:00,1818
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00,0040
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+D:\MD\Working\BuildAssembler.config
+  Updating reference topic configurations.
+    Replacing default configuration for &#39;Code Block Component&#39; with the custom configuration
+    Replaced configuration for &#39;Syntax Component&#39; (instance 1) with configuration for &#39;Syntax Component&#39;
+  Updating conceptual topic configurations.
+    Replacing default configuration for &#39;Code Block Component&#39; with the custom configuration
+    Added configuration for &#39;Syntax Component&#39; before &#39;Transform Component&#39; (instance 1)
+    Removing unused ExampleComponent.
+    Last step completed in 00:00:00,0060
+</buildStep>
+<buildStep step="BuildTopics">
+Building help topics...
+Loading configuration...
+Processing topics...
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.GetThumbnail(Inventor.ApprenticeServerDocument)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.GetThumbnail(Inventor.ApprenticeServerDocument)] Missing &lt;param name=&quot;doc&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.GetThumbnail(Inventor.ApprenticeServerDocument)] Unknown reference link target &#39;T:Inventor.ApprenticeServerDocument&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.GetThumbnail(Inventor.Document)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.GetThumbnail(Inventor.Document)] Missing &lt;param name=&quot;doc&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.GetThumbnail(Inventor.Document)] Unknown reference link target &#39;T:Inventor.Document&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Authority] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.CatalogWebLink] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Categories] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Cost] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.CostCenter] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.CreationTime] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.DateChecked] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.DeferUpdates] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Density] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Description] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Designer] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.DesignStatus] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.DocumentSubType] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.DocumentSubTypeName] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Engineer] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.EngrApprovedBy] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.EngrDateApproved] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.ExternalPropertyRevisionId] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.FlatPatternArea] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.FlatPatternLength] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.FlatPatternWidth] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.CheckedBy] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Language] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.LastUpdatedWith] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Manufacturer] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Mass] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Material] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.MfgApprovedBy] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.MfgDateApproved] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.ParameterizedTemplate] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.PartIcon] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.PartNumber] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.PartPropertyRevisionId] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Project] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.ProxyRefreshDate] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.SheetMetalArea] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.SheetMetalLength] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.SheetMetalRule] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.SheetMetalWidth] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.SizeDesignation] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Standard] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.StandardRevision] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.StandardsOrganization] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.StockNumber] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.SurfaceArea] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.TemplateRow] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.UserStatus] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.ValidMassProps] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Vendor] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.Volume] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DesignTrackingPropertiesCollection.WeldMaterial] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DocumentSummaryInformationPropertiesCollection.Category] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DocumentSummaryInformationPropertiesCollection.Company] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.DocumentSummaryInformationPropertiesCollection.Manager] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.PropertiesCollection.#ctor(Inventor.PropertySets)] Missing &lt;param name=&quot;allPropertySets&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.PropertiesCollection.#ctor(Inventor.PropertySets)] Unknown reference link target &#39;T:Inventor.PropertySets&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:Holixa.ArkDev.InventorCommon.ComponentProperties.PropertiesCollection.allPropertySets] Unknown reference link target &#39;T:Inventor.PropertySets&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.PropertiesCollection.GetProperty(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.PropertiesCollection.GetProperty(System.String)] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.PropertiesCollection.GetProperty(System.String)] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.SummaryInformationPropertiesCollection.Author] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.SummaryInformationPropertiesCollection.Comments] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.SummaryInformationPropertiesCollection.Keywords] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.SummaryInformationPropertiesCollection.LastSavedBy] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.SummaryInformationPropertiesCollection.RevisionNumber] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.SummaryInformationPropertiesCollection.Subject] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.SummaryInformationPropertiesCollection.Thumbnail] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.ComponentProperties.SummaryInformationPropertiesCollection.Title] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.UserDefinedPropertiesCollection.CreateProperty(System.String,System.Object)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.ComponentProperties.UserDefinedPropertiesCollection.CreateProperty(System.String,System.Object)] Unknown reference link target &#39;T:Inventor.Property&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.PictureDispConverter.PictureDispToIcon(stdole.IPictureDisp)] Unknown reference link target &#39;T:stdole.IPictureDisp&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.PictureDispConverter.PictureDispToImage(stdole.IPictureDisp)] Unknown reference link target &#39;T:stdole.IPictureDisp&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.PictureDispConverter.ToIPictureDisp(System.Drawing.Icon)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.PictureDispConverter.ToIPictureDisp(System.Drawing.Icon)] Missing &lt;param name=&quot;icon&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.PictureDispConverter.ToIPictureDisp(System.Drawing.Icon)] Unknown reference link target &#39;T:stdole.IPictureDisp&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.PictureDispConverter.ToIPictureDisp(System.Drawing.Image)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.PictureDispConverter.ToIPictureDisp(System.Drawing.Image)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.PictureDispConverter.ToIPictureDisp(System.Drawing.Image)] Unknown reference link target &#39;T:stdole.IPictureDisp&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.Command.#ctor(Inventor.Application)] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.CommandBase.Command.ButtonDefinition] Unknown reference link target &#39;T:Inventor.ButtonDefinition&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.Command.ButtonDefinition_OnExecute(Inventor.NameValueMap)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.Command.ButtonDefinition_OnExecute(Inventor.NameValueMap)] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.Command.CommandFailed(System.Exception)] Missing &lt;param name=&quot;ex&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.Command.CreateButton(System.String,System.String,Inventor.CommandTypesEnum,System.Object,System.String,System.String,System.Object,System.Object,System.Boolean,Inventor.ButtonDisplayEnum)] Unknown reference link target &#39;T:Inventor.CommandTypesEnum&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.Command.CreateButton(System.String,System.String,Inventor.CommandTypesEnum,System.Object,System.String,System.String,System.Object,System.Object,System.Boolean,Inventor.ButtonDisplayEnum)] Unknown reference link target &#39;T:Inventor.ButtonDisplayEnum&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.Command.ExecuteCommand(Inventor.NameValueMap)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.Command.ExecuteCommand(Inventor.NameValueMap)] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:Holixa.ArkDev.InventorCommon.CommandBase.Command.inventor] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.CommandBase.Command.ThisApplication] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.CommandDialog.EnableOwner(System.Boolean)] Missing &lt;param name=&quot;enable&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.CommandBase.CommandIcon.LargeRibboIcon] Unknown reference link target &#39;T:stdole.IPictureDisp&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.CommandBase.CommandIcon.SmallRibboIcon] Unknown reference link target &#39;T:stdole.IPictureDisp&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.CommandBase.ICommand.ButtonDefinition] Unknown reference link target &#39;T:Inventor.ButtonDefinition&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.ICommand.CreateButton(System.String,System.String,Inventor.CommandTypesEnum,System.Object,System.String,System.String,System.Object,System.Object,System.Boolean,Inventor.ButtonDisplayEnum)] Unknown reference link target &#39;T:Inventor.CommandTypesEnum&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.CommandBase.ICommand.CreateButton(System.String,System.String,Inventor.CommandTypesEnum,System.Object,System.String,System.String,System.Object,System.Object,System.Boolean,Inventor.ButtonDisplayEnum)] Unknown reference link target &#39;T:Inventor.ButtonDisplayEnum&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.CommandBase.ICommand.ThisApplication] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.CommandBase.ICommandIcon.LargeRibboIcon] Unknown reference link target &#39;T:stdole.IPictureDisp&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.CommandBase.ICommandIcon.SmallRibboIcon] Unknown reference link target &#39;T:stdole.IPictureDisp&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.InventorProvider.IInventorProvider.GetInventor] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorProvider.IInventorProvider.GetInventor] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.InventorProvider.SimpleProvider.#ctor(System.Int32)] Missing &lt;param name=&quot;timeout&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorProvider.SimpleProvider.GetInventor] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.PromptBox.Show(Inventor.Application,System.String,System.String,System.Windows.Forms.MessageBoxButtons,System.Windows.Forms.MessageBoxIcon,System.Windows.Forms.MessageBoxDefaultButton,Inventor.PromptMessageRestrictionsEnum,System.String[])] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.PromptBox.Show(Inventor.Application,System.String,System.String,System.Windows.Forms.MessageBoxButtons,System.Windows.Forms.MessageBoxIcon,System.Windows.Forms.MessageBoxDefaultButton,Inventor.PromptMessageRestrictionsEnum,System.String[])] Unknown reference link target &#39;T:Inventor.PromptMessageRestrictionsEnum&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.#ctor(Inventor.Application)] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyRibbon] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingRibbon] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesRibbon] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartRibbon] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationRibbon] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentRibbon] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.ZeroDocRibbon] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.#ctor(Inventor.Ribbon)] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.AddInsTab] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.GetStarted] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabAECExchange] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabAECExchange_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabAFEA] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabAFEA_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabAssemble] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabCable_Harness] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabCable_Harness_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabDesign] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabEnvironments] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabInspect] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabManage] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabModel] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabRender] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabRender_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabReturn] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabSimulation] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabSimulation_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabSketch] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabSketch_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabTools] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabTube_Pipe] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabTube_Pipe_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabTube_Pipe_Run] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabTube_Pipe_Run_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabVault] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabVault_Upgrade] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabView] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabWeld] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.AssemblyTabs.TabWeld_ReturnParent] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.#ctor(Inventor.Ribbon)] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.AddInsTab] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.GetStarted] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabAnnotate] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabAnnotateESKD] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabEnvironments] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabManage] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabNailboard] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabNailboard_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabNailboard_Review] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabPlaceViews] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabReturn] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabReview] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabSketch] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabSketch_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabTools] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabVault] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabVault_Upgrade] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.DrawingTabs.TabView] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.#ctor(Inventor.Ribbon)] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.AddInsTab] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.GetStarted] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.TabEnvironments] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.TabiFeature] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.TabTools] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.TabVault] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.TabVault_Upgrade] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.iFeaturesTabs.TabView] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.#ctor(Inventor.Ribbon)] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.AddInsTab] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.GetStarted] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.Tab3DSketch] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.Tab3DSketch_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabAECExchange] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabAECExchange_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabAFEA] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabAFEA_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabConstruction] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabConstruction_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabEditBaseSolid] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabEditBaseSolid_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabEnvironments] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabFlatPattern] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabInspect] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabManage] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabModel] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabRender] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabRender_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabReturn] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabRoute] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabRoute_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabSheetMetal] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabSketch] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabSketch_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabStressAnalysis_Exit] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabTools] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabVault] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabVault_Upgrade] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PartTabs.TabView] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.#ctor(Inventor.Ribbon)] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.AddInsTab] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.GetStarted] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.TabEnvironments] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.TabManage] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.TabReturn] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.TabTools] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.TabVault] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.TabVault_Upgrade] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.PresentationTabs.TabView] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.#ctor(Inventor.Ribbon)] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.AddInsTab] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.GetStarted] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.TabCustomView] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.TabEngineersNotebook] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.TabEngineersNotebookTools] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.TabEngineersNotebookView] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.TabVault] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.UnknownDocumentTabs.TabVault_Upgrade] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.ZeroDocTabs.#ctor(Inventor.Ribbon)] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.ZeroDocTabs.AddInsTab] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.ZeroDocTabs.GetStarted] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.ZeroDocTabs.TabTools] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.ZeroDocTabs.TabVault] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.InventorUI.Ribbons.ZeroDocTabs.TabVault_Upgrade] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.#ctor(Inventor.Application,System.String)] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateCommandButton(Holixa.ArkDev.InventorCommon.CommandBase.ICommand,System.String,Holixa.ArkDev.InventorCommon.CommandBase.ICommandIcon,System.String,System.String,Inventor.CommandTypesEnum)] Unknown reference link target &#39;T:Inventor.CommandTypesEnum&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateCommandButton(Holixa.ArkDev.InventorCommon.CommandBase.ICommand,System.String,System.String,Holixa.ArkDev.InventorCommon.CommandBase.ICommandIcon,System.String,System.String,Inventor.CommandTypesEnum)] Unknown reference link target &#39;T:Inventor.CommandTypesEnum&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateRibbonPanel(Inventor.RibbonTab,System.String,System.String,System.String,System.Boolean)] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateRibbonPanel(Inventor.RibbonTab,System.String,System.String,System.String,System.Boolean)] Unknown reference link target &#39;T:Inventor.RibbonPanel&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateRibbonTab(Inventor.Ribbon,System.String,System.String,System.String,System.Boolean,System.Boolean)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateRibbonTab(Inventor.Ribbon,System.String,System.String,System.String,System.Boolean,System.Boolean)] Unknown reference link target &#39;T:Inventor.Ribbon&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateRibbonTab(Inventor.Ribbon,System.String,System.String,System.String,System.Boolean,System.Boolean)] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateRibbonTab(System.String,System.String,System.String,System.String,System.Boolean,System.Boolean)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.CreateRibbonTab(System.String,System.String,System.String,System.String,System.Boolean,System.Boolean)] Unknown reference link target &#39;T:Inventor.RibbonTab&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.Finalize] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [E:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.OnEnvironmentChange] Unknown reference link target &#39;T:Inventor.UserInterfaceEventsSink_OnEnvironmentChangeEventHandler&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [E:Holixa.ArkDev.InventorCommon.InventorUI.RibbonUI.OnResetRibbonInterface] Unknown reference link target &#39;T:Inventor.UserInterfaceEventsSink_OnResetRibbonInterfaceEventHandler&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.ExportPartsListOptions.#ctor(Inventor.Application)] Missing &lt;param name=&quot;inventor&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.ExportPartsListOptions.#ctor(Inventor.Application)] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.ExportPartsListOptions.LoadNameValueMap(Inventor.NameValueMap)] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.ExportPartsListOptions.ToNameValueMap(Inventor.NameValueMap@)] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.GetMinimumDistanceContext.#ctor(Inventor.Application)] Missing &lt;param name=&quot;inventor&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.GetMinimumDistanceContext.#ctor(Inventor.Application)] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.GetMinimumDistanceContext.ClosestPointOne] Unknown reference link target &#39;T:Inventor.Point&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.GetMinimumDistanceContext.ClosestPointTwo] Unknown reference link target &#39;T:Inventor.Point&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.GetMinimumDistanceContext.IntersectionPoint] Unknown reference link target &#39;T:Inventor.Point&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.GetMinimumDistanceContext.LoadNameValueMap(Inventor.NameValueMap)] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.GetMinimumDistanceContext.ToNameValueMap(Inventor.NameValueMap@)] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.SpecialNameValueMap.#ctor(Inventor.Application)] Missing &lt;param name=&quot;inventor&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.SpecialNameValueMap.#ctor(Inventor.Application)] Unknown reference link target &#39;T:Inventor.Application&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.SpecialNameValueMap.LoadNameValueMap(Inventor.NameValueMap)] Missing &lt;param name=&quot;map&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.SpecialNameValueMap.LoadNameValueMap(Inventor.NameValueMap)] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.SpecialNameValueMap.NameValueMap] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:Holixa.ArkDev.InventorCommon.SpecialNameValueMaps.SpecialNameValueMap.ToNameValueMap(Inventor.NameValueMap@)] Unknown reference link target &#39;T:Inventor.NameValueMap&#39;.
+Processed 363 topic(s)
+264 warning(s)
+CopyFromIndexComponent: &quot;metadata&quot; in-memory cache entries used: 1 of 15.
+ResolveArtLinksComponent: Copying media files...
+CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 4 of 15.
+CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 1 of 30.
+    Last step completed in 00:00:04,7789
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertCaution.png -&gt; D:\MD\Working\Output\Markdown\media\AlertCaution.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertLanguage.png -&gt; D:\MD\Working\Output\Markdown\media\AlertLanguage.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertNote.png -&gt; D:\MD\Working\Output\Markdown\media\AlertNote.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertSecurity.png -&gt; D:\MD\Working\Output\Markdown\media\AlertSecurity.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertToDo.png -&gt; D:\MD\Working\Output\Markdown\media\AlertToDo.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\MarkdownContent\_Footer.md -&gt; D:\MD\Working\Output\Markdown\_Footer.md
+    Last step completed in 00:00:00,0177
+</buildStep>
+<buildStep step="GenerateHelpProject">
+Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="CompilingHelpFile">
+Generating markdown content...
+Finished generating 363 topics
+Copying content to output folder...
+Finished copying 372 files
+    Last step completed in 00:00:01,3839
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00,2349
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 29.09.2022 22:33:18.  Total time: 00:00:08,7198
+
+</buildStep>
+</shfbBuild>
